@@ -46,14 +46,15 @@ Ele transforma texto comum em algo bonito e organizado.
 
 🧩 Principais tags do Markdown
 
-Função	Código
-Título	# Título
-Subtítulo	## Subtítulo
-Negrito	**texto**
-Itálico	*texto*
-Lista	- item
-Link	[texto](url)
-Código	```code```
+|Função   |Código       |
+|---------|-------------|
+|Título	  |# Título     |
+|Subtítulo|	## Subtítulo|
+|Negrito  |	**texto**   |
+|Itálico  |	*texto*     |
+|Lista    |	- item      |
+|Link     |	[texto](url)|
+|Código   |	```code```  |
 
 ---
 
